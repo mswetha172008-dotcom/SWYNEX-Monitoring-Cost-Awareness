@@ -21,11 +21,11 @@ Deployment monitored: https://swynex-basic-cloud-deployment.netlify.app
 - [x] Delete the project if it is no longer needed.
 
 ## 4. Access-Control Checklist
-- [x] Only I have write access to the GitHub repository.
-- [x] Netlify GitHub app is limited to selected repository only (not all repos).
-- [x] No passwords, tokens or API keys stored in the repository.
-- [x] Two-factor authentication enabled on GitHub (recommended).
-- [x] Project is public by choice because it is a demo site with no private data.
+- [ ] Only I have write access to the GitHub repository.
+- [ ] Netlify GitHub app is limited to selected repository only (not all repos).
+- [ ] No passwords, tokens or API keys stored in the repository.
+- [ ] Two-factor authentication enabled on GitHub (recommended).
+- [ ] Project is public by choice because it is a demo site with no private data.
 
 ## 5. Learnings
 Learned how to check deployment health through logs and status checks, set up basic alerts, and keep cloud costs and access under control.
